@@ -31,7 +31,6 @@ export const JabodetabekMapSection: React.FC<JabodetabekMapSectionProps> = ({
     bekasi: 'Pondok Gede, Jatiwaringin & Kota Bekasi',
     'jakarta-timur': 'Duren Sawit, Jatinegara, Cakung & Sekitar',
     'jakarta-selatan': 'Tebet, Pasar Minggu, Cilandak & Sekitar',
-    depok: 'Margonda, Cimanggis, Cinere & Sekitar',
   };
 
   const handleSelectRegion = (slug: string) => {
@@ -51,7 +50,7 @@ export const JabodetabekMapSection: React.FC<JabodetabekMapSectionProps> = ({
             Wilayah Jangkauan Layanan Teknisi
           </h2>
           <p className="text-sm sm:text-base text-text-muted leading-relaxed">
-            Workshop kami berpusat di Pondok Gede, Kota Bekasi, dengan rute teknisi panggilan terjadwal khusus untuk area Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.
+            Workshop kami berpusat di Pondok Gede, Kota Bekasi, dengan rute teknisi panggilan terjadwal khusus untuk area Bekasi, Jakarta Timur, dan Jakarta Selatan.
           </p>
         </div>
         <div className="lg:col-span-5 lg:text-right text-xs text-text-muted">

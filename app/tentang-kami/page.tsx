@@ -12,7 +12,7 @@ import { buildPageMetadata, buildBreadcrumbJsonLd } from '@/lib/seo';
 export const metadata: Metadata = buildPageMetadata({
   title: `Tentang Kami - ${businessInfo.name} | Service Kulkas & Mesin Cuci`,
   description:
-    'Mengenal D\'cool Technical Service: layanan service dan perbaikan panggilan serta tukar tambah baru dan bekas kulkas dan mesin cuci di area Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+    'Mengenal D\'cool Technical Service: layanan service dan perbaikan panggilan independen untuk kulkas dan mesin cuci (LG, Samsung, Electrolux & lainnya) di area Bekasi, Jakarta Timur, dan Jakarta Selatan.',
   path: '/tentang-kami',
 });
 
@@ -56,7 +56,7 @@ export default function TentangKamiPage() {
             {businessInfo.name}
           </h1>
           <p className="text-base sm:text-lg text-text-muted leading-relaxed">
-            {businessInfo.tagline}. Kami melayani pemeriksaan fisik, perbaikan langsung di tempat, serta tukar tambah unit baru dan bekas untuk kulkas (1 pintu, 2 pintu, side-by-side, freezer, showcase, chiller) dan mesin cuci segala jenis di wilayah Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.
+            {businessInfo.tagline}. Kami melayani pemeriksaan fisik, perbaikan langsung di tempat, serta tukar tambah unit baru dan bekas untuk kulkas (1 pintu, 2 pintu, side-by-side, freezer, showcase, chiller) dan mesin cuci segala jenis di wilayah Bekasi, Jakarta Timur, dan Jakarta Selatan.
           </p>
 
           <dl className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-border text-xs sm:text-sm">
@@ -157,10 +157,10 @@ export default function TentangKamiPage() {
             </span>
             <div className="space-y-1.5">
               <h3 className="text-lg font-bold text-primary-900">
-                Rute Terjadwal di 4 Wilayah Inti
+                Rute Terjadwal di 3 Wilayah Inti
               </h3>
               <p className="text-sm text-text-muted leading-relaxed">
-                Kami memfokuskan armada teknisi pada wilayah Kota &amp; Kabupaten Bekasi, Jakarta Timur, Jakarta Selatan, dan Kota Depok agar waktu kedatangan sesuai dengan rentang jadwal yang telah dikonfirmasi bersama pelanggan.
+                Kami memfokuskan armada teknisi pada wilayah Kota &amp; Kabupaten Bekasi, Jakarta Timur, dan Jakarta Selatan agar waktu kedatangan sesuai dengan rentang jadwal yang telah dikonfirmasi bersama pelanggan.
               </p>
             </div>
           </li>

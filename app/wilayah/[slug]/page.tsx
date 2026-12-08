@@ -8,7 +8,7 @@ import { Button, WhatsAppIcon } from '@/components/ui/Button';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { regionsData } from '@/lib/content/regions';
 import { servicesData, tradeInInfo } from '@/lib/content/services';
-import { businessInfo } from '@/lib/content/business';
+import { businessInfo, servicePricing } from '@/lib/content/business';
 import { generateWhatsAppUrl } from '@/lib/whatsapp';
 import {
   buildPageMetadata,
@@ -68,12 +68,6 @@ const REGION_FIELD_PHOTOS: Record<
     alt: 'Pengecekan sirkulasi pendingin kulkas dua pintu di area Jakarta Selatan',
     caption:
       'Melayani panggilan ke rumah tinggal, apartemen, dan ruko komersial di Jakarta Selatan.',
-  },
-  depok: {
-    src: '/images/kulkas-cek-jalur-belakang.jpg',
-    alt: 'Pemeriksaan jalur kelistrikan dan kompresor belakang kulkas di wilayah Depok',
-    caption:
-      'Kunjungan teknisi terjadwal untuk area Cimanggis, Margonda, Beji, Cinere, hingga Sawangan.',
   },
 };
 
@@ -393,6 +387,18 @@ export default async function RegionDetailPage({ params }: PageProps) {
                 <dt className="text-slate-300">Jam Operasional</dt>
                 <dd className="font-semibold text-white text-right">
                   {businessInfo.operatingHours}
+                </dd>
+              </div>
+              <div className="flex justify-between gap-2 py-1 border-b border-white/10">
+                <dt className="text-slate-300">Biaya Kunjungan / Cek</dt>
+                <dd className="font-semibold text-white text-right tabular-nums">
+                  {servicePricing.visitFeeFormatted}
+                </dd>
+              </div>
+              <div className="flex justify-between gap-2 py-1 border-b border-white/10">
+                <dt className="text-slate-300">Kunjungan &amp; Servis</dt>
+                <dd className="font-semibold text-emerald-400 text-right tabular-nums">
+                  {servicePricing.visitAndServiceFeeFormatted} (di luar sparepart)
                 </dd>
               </div>
               <div className="flex justify-between gap-2 py-1">

@@ -158,18 +158,23 @@ export function trackEvent(
     const waLabel = process.env.NEXT_PUBLIC_GOOGLE_ADS_WA_CONVERSION_LABEL;
     const phoneLabel = process.env.NEXT_PUBLIC_GOOGLE_ADS_PHONE_CONVERSION_LABEL;
 
-    if (
-      googleAdsId &&
-      waLabel &&
-      (canonicalEvent === 'click_whatsapp' || canonicalEvent === 'generate_lead')
-    ) {
+    const waSendTo =
+      process.env.NEXT_PUBLIC_GOOGLE_ADS_WA_SEND_TO ||
+      (googleAdsId && waLabel ? `${googleAdsId}/${waLabel}` : undefined);
+
+    const phoneSendTo =
+      process.env.NEXT_PUBLIC_GOOGLE_ADS_PHONE_SEND_TO ||
+      (googleAdsId && phoneLabel ? `${googleAdsId}/${phoneLabel}` : undefined);
+
+    // Fire WA conversion once per WhatsApp click (avoid double-counting generate_lead + click_whatsapp)
+    if (waSendTo && canonicalEvent === 'click_whatsapp') {
       window.gtag('event', 'conversion', {
-        send_to: `${googleAdsId}/${waLabel}`,
+        send_to: waSendTo,
         transaction_id: eventId,
       });
-    } else if (googleAdsId && phoneLabel && canonicalEvent === 'click_phone') {
+    } else if (phoneSendTo && canonicalEvent === 'click_phone') {
       window.gtag('event', 'conversion', {
-        send_to: `${googleAdsId}/${phoneLabel}`,
+        send_to: phoneSendTo,
         transaction_id: eventId,
       });
     }

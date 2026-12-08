@@ -75,6 +75,30 @@ export const Footer: React.FC = () => {
                   Tukar Tambah Baru &amp; Bekas
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/merek/lg"
+                  className="hover:text-white transition-colors focus-visible:ring-1 focus-visible:ring-white rounded-sm py-0.5 inline-block"
+                >
+                  Service Kulkas &amp; Mesin Cuci LG
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/merek/samsung"
+                  className="hover:text-white transition-colors focus-visible:ring-1 focus-visible:ring-white rounded-sm py-0.5 inline-block"
+                >
+                  Service Kulkas &amp; Mesin Cuci Samsung
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/merek/electrolux"
+                  className="hover:text-white transition-colors focus-visible:ring-1 focus-visible:ring-white rounded-sm py-0.5 inline-block"
+                >
+                  Service Kulkas &amp; Mesin Cuci Electrolux
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -106,14 +130,6 @@ export const Footer: React.FC = () => {
                   className="hover:text-white transition-colors focus-visible:ring-1 focus-visible:ring-white rounded-sm py-0.5 inline-block"
                 >
                   Jakarta Selatan
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/wilayah/depok"
-                  className="hover:text-white transition-colors focus-visible:ring-1 focus-visible:ring-white rounded-sm py-0.5 inline-block"
-                >
-                  Kota Depok
                 </Link>
               </li>
             </ul>

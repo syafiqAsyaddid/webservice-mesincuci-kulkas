@@ -4,13 +4,15 @@ export const faqData: FAQItem[] = [
   {
     id: 'faq-cara-pesan',
     question: 'Bagaimana alur pemesanan jasa service panggilan?',
-    answer: 'Cukup klik tombol WhatsApp, lalu kirimkan format pemesanan berisi Nama, Alamat lengkap, dan Keluhan perangkat Anda. Teknisi kami akan langsung merespons dan mengonfirmasi rute kedatangan.',
+    answer:
+      'Cukup klik tombol WhatsApp, lalu kirimkan format pemesanan berisi Nama, Alamat lengkap, merek, dan keluhan perangkat Anda. Kami menginformasikan rincian biaya kunjungan maupun jasa servis di awal, lalu selanjutnya teknisi kami akan mengonfirmasi ulang waktu/jam kunjungannya sebelum berangkat.',
     category: 'umum',
   },
   {
     id: 'faq-area',
     question: 'Wilayah mana saja yang dilayani?',
-    answer: 'Kami melayani panggilan teknisi khusus untuk wilayah Kota & Kabupaten Bekasi, Jakarta Timur, Jakarta Selatan, dan Kota Depok.',
+    answer:
+      'Kami memfokuskan panggilan teknisi khusus untuk wilayah Kota & Kabupaten Bekasi, Jakarta Timur, dan Jakarta Selatan agar jadwal kedatangan lebih terukur.',
     category: 'wilayah',
   },
   {
@@ -27,14 +29,16 @@ export const faqData: FAQItem[] = [
   },
   {
     id: 'faq-biaya-cek',
-    question: 'Apakah ada biaya pengecekan jika batal diperbaiki?',
-    answer: 'Jika teknisi telah tiba dan melakukan pembongkaran pemeriksaan fisik namun perbaikan dibatalkan oleh pelanggan, hanya dikenakan biaya transportasi dan pengecekan standar (dikonfirmasi secara transparan sebelum teknisi berangkat).',
+    question: 'Berapa biaya kunjungan dan biaya jasa servis teknisi?',
+    answer:
+      'Untuk layanan panggilan standar, biaya kunjungan dan pengecekan adalah Rp 175.000 apabila perbaikan tidak dilanjutkan. Jika dilanjutkan dengan pengerjaan, biaya kunjungan dan servis adalah Rp 250.000 di luar sparepart apabila nanti ada komponen yang perlu diganti. Harga sparepart selalu disampaikan dan disepakati terlebih dahulu di lokasi.',
     category: 'biaya',
   },
   {
     id: 'faq-merek',
     question: 'Merek apa saja yang dapat ditangani?',
-    answer: 'Kami menangani seluruh merek terkemuka seperti Sharp, Panasonic, LG, Samsung, Polytron, Aqua, Electrolux, Toshiba, Sanken, Daikin, Modena, Gea, RSA, dan lainnya baik sistem konvensional maupun inverter.',
+    answer:
+      'Kami berpengalaman menangani unit merek prioritas seperti LG, Samsung, dan Electrolux (baik tipe inverter, side-by-side, maupun front loading), serta berbagai merek lain seperti Sharp, Panasonic, Polytron, Aqua, Toshiba, Modena, Bosch, Gea, dan RSA. D\'cool Technical Service adalah layanan panggilan independen dan bukan pusat servis resmi merek tertentu.',
     category: 'kulkas',
   },
 ];

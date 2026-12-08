@@ -10,8 +10,9 @@ import { TradeInSection } from '@/components/sections/TradeInSection';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { servicesData, priorityIssues } from '@/lib/content/services';
 import { regionsData } from '@/lib/content/regions';
+import { priorityBrands } from '@/lib/content/brands';
 import { faqData } from '@/lib/content/faq';
-import { businessInfo } from '@/lib/content/business';
+import { businessInfo, servicePricing } from '@/lib/content/business';
 import { generateWhatsAppUrl } from '@/lib/whatsapp';
 import {
   buildPageMetadata,
@@ -21,11 +22,20 @@ import {
 } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Jasa Service Mesin Cuci Panggilan Bekasi, Jaktim, Jaksel & Depok (Front Loading, Top Loading, 2 Tabung)',
+  title: 'Jasa Service Mesin Cuci Panggilan Bekasi, Jaktim & Jaksel (LG, Samsung, Electrolux)',
   description:
-    'Layanan service mesin cuci panggilan langsung ke rumah atau laundry untuk tipe front loading, top loading 1 tabung, 2 tabung, dan dryer. Pengecekan terbuka di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+    'Layanan service mesin cuci panggilan langsung ke rumah atau laundry untuk unit LG, Samsung, Electrolux & lainnya (front loading, top loading, 2 tabung, dryer) di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
   path: '/layanan/service-mesin-cuci',
   ogImage: '/images/mesincuci-bongkar-unit.jpg',
+  keywords: [
+    'service mesin cuci bekasi',
+    'service mesin cuci jakarta timur',
+    'service mesin cuci jakarta selatan',
+    'service mesin cuci lg',
+    'service mesin cuci samsung',
+    'service mesin cuci electrolux',
+    'service mesin cuci front loading',
+  ],
 });
 
 const mesinCuciApplianceSpecs = [
@@ -160,7 +170,7 @@ export default function ServiceMesinCuciPage() {
                 <span>Wilayah Kunjungan</span>
               </dt>
               <dd className="font-bold text-primary-900 mt-1">
-                Bekasi, Jaktim, Jaksel &amp; Depok
+                Bekasi, Jaktim &amp; Jaksel
               </dd>
             </div>
             <div>
@@ -173,9 +183,12 @@ export default function ServiceMesinCuciPage() {
               </dd>
             </div>
             <div>
-              <dt className="text-xs text-text-muted">Sistem Biaya</dt>
-              <dd className="font-bold text-emerald-800 mt-1">
-                Disepakati Setelah Cek Fisik
+              <dt className="text-xs text-text-muted">Biaya Standar Panggilan</dt>
+              <dd className="font-bold text-emerald-800 mt-1 tabular-nums">
+                Kunjungan Rp 175 rb | Servis Rp 250 rb
+              </dd>
+              <dd className="text-[11px] text-text-muted mt-0.5">
+                {servicePricing.sparepartNote}
               </dd>
             </div>
           </dl>
@@ -243,6 +256,30 @@ export default function ServiceMesinCuciPage() {
                   {spec.focus}
                 </p>
                 </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Priority Brand Quick Links + Independent Note */}
+        <div className="bg-[#F8FAFC] border border-border rounded-card p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="space-y-1">
+            <p className="text-xs font-bold text-primary-900">
+              Halaman Panduan Merek Prioritas (Layanan Independen):
+            </p>
+            <p className="text-xs text-text-muted">
+              Pelajari penanganan unit front loading, top loading inverter &amp; dryer per merek. Bukan pusat servis resmi merek.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {priorityBrands.map((b) => (
+              <Link
+                key={b.slug}
+                href={`/merek/${b.slug}`}
+                className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-button bg-white border border-border hover:border-primary-700 text-xs font-bold text-primary-900 transition-colors"
+              >
+                <span>Service Mesin Cuci {b.name}</span>
+                <ArrowRight className="w-3.5 h-3.5 text-text-muted" />
+              </Link>
             ))}
           </div>
         </div>

@@ -53,7 +53,7 @@ export const WilayahExplorer: React.FC<WilayahExplorerProps> = ({
   }, [regions, selectedRegionSlug, searchQuery]);
 
   const regionTabs = [
-    { slug: 'semua', label: 'Semua Area (4 Wilayah)' },
+    { slug: 'semua', label: 'Semua Area (3 Wilayah)' },
     ...regions.map((r) => ({
       slug: r.slug,
       label: r.slug === 'bekasi' ? 'Bekasi (Pusat)' : r.name,
@@ -106,7 +106,7 @@ export const WilayahExplorer: React.FC<WilayahExplorerProps> = ({
             </div>
             <div className="space-y-1 sm:border-l sm:border-border sm:pl-4">
               <dt className="text-text-muted font-medium">Wilayah Jangkauan</dt>
-              <dd className="font-bold text-primary-900">Bekasi, Jaktim, Jaksel &amp; Depok</dd>
+              <dd className="font-bold text-primary-900">Bekasi, Jaktim &amp; Jaksel</dd>
             </div>
           </dl>
 
@@ -183,7 +183,7 @@ export const WilayahExplorer: React.FC<WilayahExplorerProps> = ({
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Cari kecamatan (misal: Tebet, Pondok Gede, Cinere)..."
+              placeholder="Cari kecamatan (misal: Tebet, Pondok Gede, Duren Sawit)..."
               className="w-full min-h-[44px] pl-10 pr-9 py-2 bg-white border border-border rounded-button text-xs sm:text-sm text-text placeholder:text-[#526574] focus:outline-none focus:ring-2 focus:ring-focus"
             />
             {searchQuery && (
@@ -247,7 +247,7 @@ export const WilayahExplorer: React.FC<WilayahExplorerProps> = ({
               Kecamatan &ldquo;{searchQuery}&rdquo; belum tercantum di daftar ringkas kami
             </p>
             <p className="text-xs sm:text-sm text-text-muted max-w-md mx-auto leading-relaxed">
-              Selama lokasi Anda berada di area Bekasi, Jakarta Timur, Jakarta Selatan, atau Depok, teknisi kami tetap dapat menjangkau alamat Anda.
+              Selama lokasi Anda berada di area Bekasi, Jakarta Timur, atau Jakarta Selatan, teknisi kami tetap dapat menjangkau alamat Anda.
             </p>
             <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
               <Button

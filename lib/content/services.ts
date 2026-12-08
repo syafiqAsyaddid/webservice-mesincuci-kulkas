@@ -92,7 +92,7 @@ export const tradeInInfo: TradeInServiceInfo = {
   benefits: [
     'Menerima tukar tambah unit baru maupun bekas dengan penaksiran terbuka',
     'Tersedia unit baru & seken siap pakai berkualitas yang telah lulus uji teknisi',
-    'Pengantaran dan pengambilan unit langsung ke lokasi Anda di Bekasi, Jaktim, Jaksel, dan Depok',
+    'Pengantaran dan pengambilan unit langsung ke lokasi Anda di Bekasi, Jaktim, dan Jaksel',
     'Pengecekan dan tes langsung fungsi unit di tempat saat serah terima',
   ],
   supportedAppliances: [
@@ -121,7 +121,7 @@ export const priorityIssues: IssueDetail[] = [
       'Pemeriksaan relay, overload, dan kondisi ampere kompresor',
     ],
     serviceAreaSummary:
-      'Tersedia panggilan teknisi untuk area Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok sesuai konfirmasi jadwal.',
+      'Tersedia panggilan teknisi untuk area Bekasi, Jakarta Timur, dan Jakarta Selatan sesuai konfirmasi jadwal.',
     relatedFaqIds: ['faq-biaya-cek', 'faq-cara-pesan'],
     imagePath: '/images/kulkas-manifold-kompresor.jpg',
     imageCaption: 'Pengujian tekanan sirkuit refrigeran pada kompresor menggunakan manifold gauge',
@@ -141,7 +141,7 @@ export const priorityIssues: IssueDetail[] = [
       'Pemeriksaan jalur sirkuit daya pada modul digital PCB',
     ],
     serviceAreaSummary:
-      'Layanan panggilan langsung ke rumah atau tempat usaha Anda di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+      'Layanan panggilan langsung ke rumah atau tempat usaha Anda di Bekasi, Jakarta Timur, dan Jakarta Selatan.',
     relatedFaqIds: ['faq-biaya-cek', 'faq-cara-pesan'],
     imagePath: '/images/kulkas-vakum-kompresor.jpg',
     imageCaption: 'Pemeriksaan fisik blok kelistrikan kompresor, relay starter, dan jalur daya utama',
@@ -161,7 +161,7 @@ export const priorityIssues: IssueDetail[] = [
       'Pemeriksaan bak penampungan air kondensasi di atas kompresor',
     ],
     serviceAreaSummary:
-      'Melayani wilayah Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok terkonfirmasi.',
+      'Melayani wilayah Bekasi, Jakarta Timur, dan Jakarta Selatan terkonfirmasi.',
     relatedFaqIds: ['faq-biaya-cek', 'faq-cara-pesan'],
     imagePath: '/images/kulkas-cek-jalur-belakang.jpg',
     imageCaption: 'Inspeksi saluran pembuangan air kondensasi dan bak penampung di belakang bawah unit',
@@ -181,7 +181,7 @@ export const priorityIssues: IssueDetail[] = [
       'Penataan ulang pipa pendingin agar tidak beradu dengan bodi kulkas',
     ],
     serviceAreaSummary:
-      'Kunjungan teknisi panggilan wilayah Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+      'Kunjungan teknisi panggilan wilayah Bekasi, Jakarta Timur, dan Jakarta Selatan.',
     relatedFaqIds: ['faq-biaya-cek', 'faq-cara-pesan'],
     imagePath: '/images/kulkas-cek-kabinet-dalam.jpg',
     imageCaption: 'Pemeriksaan rumah kipas evaporator di ruang dalam serta dudukan kompresor belakang',
@@ -202,7 +202,7 @@ export const priorityIssues: IssueDetail[] = [
       'Pemeriksaan sensor door lock switch',
     ],
     serviceAreaSummary:
-      'Tersedia untuk area Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+      'Tersedia untuk area Bekasi, Jakarta Timur, dan Jakarta Selatan.',
     relatedFaqIds: ['faq-biaya-cek', 'faq-cara-pesan'],
     imagePath: '/images/mesincuci-bongkar-unit.jpg',
     imageCaption: 'Pembongkaran kabinet mesin cuci di lokasi untuk memeriksa mekanisme penggerak tabung',
@@ -222,7 +222,7 @@ export const priorityIssues: IssueDetail[] = [
       'Pemeriksaan kabel sinyal pengendali katup dari modul utama',
     ],
     serviceAreaSummary:
-      'Melayani perbaikan di tempat di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+      'Melayani perbaikan di tempat di Bekasi, Jakarta Timur, dan Jakarta Selatan.',
     relatedFaqIds: ['faq-biaya-cek', 'faq-cara-pesan'],
     imagePath: '/images/mesincuci-lepas-casing.jpg',
     imageCaption: 'Pelepasan panel depan untuk membersihkan sumbatan katup dan menguji pompa pembuangan',
@@ -242,7 +242,7 @@ export const priorityIssues: IssueDetail[] = [
       'Perbaikan atau penggantian komponen modul kontrol',
     ],
     serviceAreaSummary:
-      'Teknisi siap datang ke lokasi Anda di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+      'Teknisi siap datang ke lokasi Anda di Bekasi, Jakarta Timur, dan Jakarta Selatan.',
     relatedFaqIds: ['faq-biaya-cek', 'faq-cara-pesan'],
     imagePath: '/images/mesincuci-bongkar-unit.jpg',
     imageCaption: 'Pemeriksaan jalur kabel daya dan blok modul kontrol elektronik pada bagian atas unit',
@@ -262,7 +262,7 @@ export const priorityIssues: IssueDetail[] = [
       'Pembersihan katup klep penutup air kotor',
     ],
     serviceAreaSummary:
-      'Panggilan teknisi ke rumah atau tempat laundry di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+      'Panggilan teknisi ke rumah atau tempat laundry di Bekasi, Jakarta Timur, dan Jakarta Selatan.',
     relatedFaqIds: ['faq-biaya-cek', 'faq-cara-pesan'],
     imagePath: '/images/mesincuci-lepas-casing.jpg',
     imageCaption: 'Pemeriksaan karet pintu (bellow seal) dan sambungan selang bawah mesin cuci',

@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = buildPageMetadata({
   title: 'Tanya Jawab (FAQ) Layanan Service Kulkas & Mesin Cuci',
   description:
-    'Pertanyaan yang sering diajukan mengenai biaya pengecekan, wilayah panggilan (Bekasi, Jakarta Timur, Jakarta Selatan, Depok), dan alur perbaikan kulkas & mesin cuci.',
+    'Pertanyaan yang sering diajukan mengenai biaya kunjungan Rp 175.000, jasa servis Rp 250.000, wilayah panggilan (Bekasi, Jakarta Timur, Jakarta Selatan), dan merek yang ditangani.',
   path: '/faq',
 });
 

@@ -11,7 +11,7 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { priorityIssues } from '@/lib/content/services';
 import { regionsData } from '@/lib/content/regions';
 import { faqData } from '@/lib/content/faq';
-import { businessInfo } from '@/lib/content/business';
+import { businessInfo, servicePricing } from '@/lib/content/business';
 import { generateWhatsAppUrl } from '@/lib/whatsapp';
 import {
   buildPageMetadata,
@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return buildPageMetadata({
     title: `${issue.title} - Penyebab & Solusi Service Panggilan`,
-    description: `${issue.symptomSummary} Ketahui batasan diagnosa mandiri dan hubungi teknisi panggilan terpercaya di area Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.`,
+    description: `${issue.symptomSummary} Hubungi teknisi panggilan independen di area Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.`,
     path: `/kerusakan/${issue.slug}`,
     ogImage: issue.imagePath,
   });
@@ -346,6 +346,18 @@ export default async function IssueDetailPage({ params }: PageProps) {
               </div>
 
               <div className="pt-4 border-t border-border space-y-2 text-xs text-text-muted">
+                <div className="flex items-center justify-between">
+                  <span>Biaya Kunjungan / Cek:</span>
+                  <span className="font-bold text-primary-900 tabular-nums">
+                    {servicePricing.visitFeeFormatted}
+                  </span>
+                </div>
+                <div className="flex items-center justify-between gap-2">
+                  <span>Kunjungan &amp; Servis:</span>
+                  <span className="font-bold text-emerald-800 tabular-nums text-right">
+                    {servicePricing.visitAndServiceFeeFormatted} (di luar sparepart)
+                  </span>
+                </div>
                 <div className="flex items-center justify-between">
                   <span>Telepon Langsung:</span>
                   <a

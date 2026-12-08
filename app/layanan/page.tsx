@@ -7,6 +7,8 @@ import { TradeInSection } from '@/components/sections/TradeInSection';
 import { Button, WhatsAppIcon } from '@/components/ui/Button';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { servicesData, priorityIssues } from '@/lib/content/services';
+import { priorityBrands } from '@/lib/content/brands';
+import { servicePricing } from '@/lib/content/business';
 import { generateWhatsAppUrl } from '@/lib/whatsapp';
 import {
   buildPageMetadata,
@@ -17,7 +19,7 @@ import {
 export const metadata: Metadata = buildPageMetadata({
   title: 'Service dan Perbaikan Kulkas & Mesin Cuci | Menerima Tukar Tambah Baru & Bekas',
   description:
-    'Layanan service dan perbaikan panggilan serta tukar tambah baru dan bekas untuk kulkas (1 pintu, 2 pintu, side by side, freezer, showcase, chiller) dan mesin cuci segala jenis di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+    'Layanan service dan perbaikan panggilan serta tukar tambah baru dan bekas untuk kulkas & mesin cuci (LG, Samsung, Electrolux & merek lainnya) di Bekasi, Jakarta Timur, dan Jakarta Selatan.',
   path: '/layanan',
 });
 
@@ -65,7 +67,7 @@ export default function LayananPage() {
             Service dan Perbaikan Kulkas &amp; Mesin Cuci
           </h1>
           <p className="text-base sm:text-lg text-text-muted leading-relaxed">
-            Pemeriksaan fisik langsung di tempat untuk kulkas (1 pintu, 2 pintu, side by side, freezer, showcase, chiller) dan mesin cuci segala jenis, serta menerima tukar tambah baru dan bekas di area Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.
+            Pemeriksaan fisik langsung di tempat untuk kulkas (1 pintu, 2 pintu, side by side, freezer, showcase, chiller) dan mesin cuci segala jenis, serta menerima tukar tambah baru dan bekas di area Bekasi, Jakarta Timur, dan Jakarta Selatan.
           </p>
           <div className="pt-2 flex flex-wrap items-center gap-3">
             <Link
@@ -82,15 +84,25 @@ export default function LayananPage() {
               <span>Halaman Khusus Service Mesin Cuci</span>
               <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
             </Link>
+            {priorityBrands.map((b) => (
+              <Link
+                key={b.slug}
+                href={`/merek/${b.slug}`}
+                className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-button bg-white hover:border-primary-700 text-xs sm:text-sm font-bold text-primary-900 border border-border transition-colors group"
+              >
+                <span>Service {b.name}</span>
+                <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+              </Link>
+            ))}
           </div>
         </div>
 
         <div className="lg:col-span-5 lg:border-l lg:border-border lg:pl-8 space-y-2 text-xs sm:text-sm text-text-muted">
           <p className="font-semibold text-primary-900">
-            Pengerjaan Langsung di Lokasi Anda
+            Biaya Standar &amp; Konfirmasi Teknisi
           </p>
           <p className="leading-relaxed">
-            Setiap kunjungan diawali dengan pengecekan alat ukur secara terbuka. Rincian biaya disampaikan sebelum tindakan perbaikan dimulai.
+            Biaya kunjungan <strong className="text-primary-900">{servicePricing.visitFeeFormatted}</strong>, atau kunjungan &amp; servis <strong className="text-primary-900">{servicePricing.visitAndServiceFeeFormatted}</strong> ({servicePricing.sparepartNote}). {servicePricing.confirmationNote}
           </p>
           <Link
             href="/kontak"

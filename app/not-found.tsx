@@ -78,7 +78,7 @@ export default function NotFound() {
                   Cek Wilayah Layanan
                 </span>
                 <span className="block text-xs text-text-muted mt-0.5">
-                  Bekasi, Jaktim, Jaksel &amp; Depok
+                  Bekasi, Jaktim &amp; Jaksel
                 </span>
               </div>
               <ArrowRight className="w-4 h-4 text-text-muted group-hover:text-primary-900 group-hover:translate-x-0.5 transition-all" />

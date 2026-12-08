@@ -44,7 +44,7 @@ const TRANSACTION_MODES: ModeDetail[] = [
       {
         title: 'Serah Terima & Uji Fungsi di Lokasi Anda',
         detail:
-          'Unit pengganti diantar sekaligus menjemput unit lama Anda di Bekasi, Jakarta Timur, Jakarta Selatan, atau Depok.',
+          'Unit pengganti diantar sekaligus menjemput unit lama Anda di Bekasi, Jakarta Timur, atau Jakarta Selatan.',
       },
     ],
     imageSrc: '/images/kulkas-cek-kabinet-dalam.jpg',
@@ -281,7 +281,7 @@ export const TradeInSection: React.FC<TradeInSectionProps> = ({
             <div className="pt-5 border-t border-border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="text-xs text-text-muted">
                 <span className="font-semibold text-primary-900">Area Jemput &amp; Antar: </span>
-                <span>Bekasi, Jakarta Timur, Jakarta Selatan &amp; Depok</span>
+                <span>Bekasi, Jakarta Timur &amp; Jakarta Selatan</span>
               </div>
 
               <Button

@@ -10,9 +10,9 @@ import { generateWhatsAppUrl } from '@/lib/whatsapp';
 import { buildPageMetadata, buildBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Area Layanan Service Kulkas & Mesin Cuci - Bekasi, Jaktim, Jaksel, Depok',
+  title: 'Area Layanan Service Kulkas & Mesin Cuci - Bekasi, Jaktim & Jaksel',
   description:
-    'Cakupan wilayah kunjungan teknisi panggilan serta antar-jemput jual beli kulkas dan mesin cuci di Kota & Kab. Bekasi, Jakarta Timur, Jakarta Selatan, dan Kota Depok.',
+    'Cakupan wilayah kunjungan teknisi panggilan serta antar-jemput jual beli kulkas dan mesin cuci di Kota & Kab. Bekasi, Jakarta Timur, dan Jakarta Selatan.',
   path: '/wilayah',
 });
 
@@ -53,13 +53,13 @@ export default function WilayahPage() {
             <span className="text-primary-700">&amp; Rute Kunjungan Teknisi.</span>
           </h1>
           <p className="text-base sm:text-lg text-text-muted leading-relaxed">
-            Armada teknisi kami melayani panggilan pemeriksaan, perbaikan di tempat, serta pengantaran unit jual-beli dan tukar tambah khusus untuk wilayah Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.
+            Armada teknisi kami melayani panggilan pemeriksaan, perbaikan di tempat, serta pengantaran unit jual-beli dan tukar tambah khusus untuk wilayah Bekasi, Jakarta Timur, dan Jakarta Selatan.
           </p>
         </div>
 
         <div className="lg:col-span-5 lg:border-l lg:border-border lg:pl-8 space-y-2 text-xs sm:text-sm text-text-muted">
           <p className="font-semibold text-primary-900">
-            Fokus 4 Wilayah untuk Ketepatan Waktu
+            Fokus 3 Wilayah untuk Ketepatan Waktu
           </p>
           <p className="leading-relaxed">
             Pembatasan rute operasional memastikan teknisi datang tepat sesuai jadwal yang disepakati dan ketepatan penanganan perangkat Anda.
@@ -140,7 +140,7 @@ export default function WilayahPage() {
             Ingin Memastikan Ketersediaan Jadwal Hari Ini?
           </h2>
           <p className="text-sm text-slate-300 leading-relaxed">
-            Kirimkan nama jalan atau kecamatan tempat tinggal Anda di Bekasi, Jakarta Timur, Jakarta Selatan, atau Depok melalui WhatsApp untuk konfirmasi instan.
+            Kirimkan nama jalan atau kecamatan tempat tinggal Anda di Bekasi, Jakarta Timur, atau Jakarta Selatan melalui WhatsApp untuk konfirmasi jadwal teknisi.
           </p>
         </div>
         <Button

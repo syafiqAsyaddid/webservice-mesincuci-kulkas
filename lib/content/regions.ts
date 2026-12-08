@@ -67,24 +67,4 @@ export const regionsData: RegionArea[] = [
     localOperationalNote:
       'Teknisi kami terbiasa melayani prosedur izin kunjungan teknisi di gedung apartemen, perumahan kluster, maupun rumah tinggal di area Jaksel.',
   },
-  {
-    slug: 'depok',
-    name: 'Kota Depok',
-    type: 'kota',
-    province: 'Jawa Barat',
-    isCovered: true,
-    coverageNote:
-      'Melayani panggilan perbaikan kulkas dan mesin cuci untuk area perumahan kluster, kos mahasiswa, ruko, dan tempat usaha di Kota Depok.',
-    subDistricts: [
-      'Beji & Margonda Raya',
-      'Cimanggis & Harjamukti',
-      'Sukmajaya & Grand Depok City (GDC)',
-      'Pancoran Mas & Sawangan',
-      'Cinere & Limo',
-      'Tapos & Cilodong',
-      'Bojongsari & Bedahan',
-    ],
-    localOperationalNote:
-      'Jadwal panggilan melayani hunian kos, ruko laundry, serta perumahan. Disarankan mengonfirmasi jadwal 1 hari sebelumnya untuk slot akhir pekan.',
-  },
 ];

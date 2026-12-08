@@ -98,7 +98,7 @@ export function buildLocalBusinessJsonLd() {
     '@id': `${SITE_URL}/#localbusiness`,
     name: businessInfo.name,
     description:
-      'Layanan teknisi panggilan untuk pemeriksaan dan perbaikan kulkas (1 pintu, 2 pintu, side-by-side, freezer, showcase, chiller) serta mesin cuci (front loading, top loading, 2 tabung, dryer), termasuk tukar tambah unit baru dan bekas di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+      'Layanan teknisi panggilan untuk pemeriksaan dan perbaikan kulkas (1 pintu, 2 pintu, side-by-side, freezer, showcase, chiller) serta mesin cuci (front loading, top loading, 2 tabung, dryer), termasuk tukar tambah unit baru dan bekas di Bekasi, Jakarta Timur, dan Jakarta Selatan.',
     url: SITE_URL,
     telephone: `+${businessInfo.whatsappNumber}`,
     image: [

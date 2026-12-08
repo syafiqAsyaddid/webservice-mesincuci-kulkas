@@ -88,3 +88,25 @@ export interface SEOConfig {
   canonicalUrl?: string;
   ogImage?: string;
 }
+
+export interface PriorityBrand {
+  slug: 'lg' | 'samsung' | 'electrolux';
+  name: string;
+  fullLabel: string;
+  tagline: string;
+  summary: string;
+  kulkasFocus: {
+    models: string[];
+    commonSymptoms: string[];
+    technicalNotes: string;
+  };
+  mesinCuciFocus: {
+    models: string[];
+    commonSymptoms: string[];
+    technicalNotes: string;
+  };
+  errorCodesNote: string;
+  seoTitle: string;
+  seoDescription: string;
+  seoKeywords: string[];
+}

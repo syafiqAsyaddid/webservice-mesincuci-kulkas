@@ -23,6 +23,11 @@ const nextConfig = {
         permanent: false,
       },
       {
+        source: '/wilayah/depok',
+        destination: '/wilayah',
+        permanent: true,
+      },
+      {
         source: '/estimasi-biaya',
         destination: '/layanan',
         permanent: true,

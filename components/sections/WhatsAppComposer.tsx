@@ -3,15 +3,12 @@
 import React, { useState, useRef } from 'react';
 import { Copy, Check } from 'lucide-react';
 import { Button, WhatsAppIcon } from '@/components/ui/Button';
-import { businessInfo } from '@/lib/content/business';
+import { businessInfo, servicePricing } from '@/lib/content/business';
 import { trackEvent } from '@/lib/analytics';
 
-const REGION_OPTIONS = [
-  'Bekasi',
-  'Jakarta Timur',
-  'Jakarta Selatan',
-  'Depok',
-];
+const REGION_OPTIONS = ['Bekasi', 'Jakarta Timur', 'Jakarta Selatan'];
+
+const BRAND_OPTIONS = ['LG', 'Samsung', 'Electrolux', 'Merek Lainnya'];
 
 const TOPIC_OPTIONS = [
   { id: 'kulkas', label: 'Service Kulkas / Pendingin', defaultText: 'Service Kulkas (1/2 Pintu, Showcase, Freezer)' },
@@ -22,6 +19,7 @@ const TOPIC_OPTIONS = [
 export const WhatsAppComposer: React.FC = () => {
   const [senderName, setSenderName] = useState<string>('');
   const [selectedRegion, setSelectedRegion] = useState<string>('Bekasi');
+  const [selectedBrand, setSelectedBrand] = useState<string>('LG');
   const [addressDetail, setAddressDetail] = useState<string>('');
   const [selectedTopicId, setSelectedTopicId] = useState<string>('kulkas');
   const [issueDetail, setIssueDetail] = useState<string>('');
@@ -44,8 +42,14 @@ export const WhatsAppComposer: React.FC = () => {
     .filter(Boolean)
     .join(', ');
 
-  const composedIssue = issueDetail.trim()
-    ? `${activeTopic.label} (${issueDetail.trim()})`
+  const brandLabel = selectedBrand !== 'Merek Lainnya' ? selectedBrand : '';
+
+  const issueWithDetails = [brandLabel ? `Merek ${brandLabel}` : '', issueDetail.trim()]
+    .filter(Boolean)
+    .join(' - ');
+
+  const composedIssue = issueWithDetails
+    ? `${activeTopic.label} (${issueWithDetails})`
     : activeTopic.defaultText;
 
   const fullMessageText = [
@@ -149,7 +153,7 @@ export const WhatsAppComposer: React.FC = () => {
           <div
             role="radiogroup"
             aria-labelledby="composer-region-label"
-            className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 p-1 bg-[#EEF2F6] rounded-button border border-border"
+            className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 p-1 bg-[#EEF2F6] rounded-button border border-border"
           >
             {REGION_OPTIONS.map((reg) => {
               const isSelected = reg === selectedRegion;
@@ -176,7 +180,42 @@ export const WhatsAppComposer: React.FC = () => {
           </div>
         </div>
 
-        {/* 3. Optional Quick Inputs (Nama, Alamat, Detail Keluhan) */}
+        {/* 3. Pilih Merek Perangkat */}
+        <div className="space-y-2">
+          <span id="composer-brand-label" className="block text-xs font-bold text-primary-900">
+            3. Pilih Merek Perangkat
+          </span>
+          <div
+            role="radiogroup"
+            aria-labelledby="composer-brand-label"
+            className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 p-1 bg-[#EEF2F6] rounded-button border border-border"
+          >
+            {BRAND_OPTIONS.map((brand) => {
+              const isSelected = brand === selectedBrand;
+              return (
+                <button
+                  key={brand}
+                  type="button"
+                  role="radio"
+                  aria-checked={isSelected}
+                  onClick={() => {
+                    notifyFormStart();
+                    setSelectedBrand(brand);
+                  }}
+                  className={`min-h-[44px] px-2.5 py-2 text-xs font-bold rounded-[8px] transition-all duration-150 cursor-pointer ${
+                    isSelected
+                      ? 'bg-white text-primary-900 border border-border/80 shadow-2xs'
+                      : 'text-text-muted hover:text-text border border-transparent'
+                  }`}
+                >
+                  <span>{brand}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* 4. Optional Quick Inputs (Nama, Alamat, Detail Keluhan) */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
           <div className="space-y-1.5">
             <label
@@ -209,7 +248,7 @@ export const WhatsAppComposer: React.FC = () => {
               value={addressDetail}
               onFocus={notifyFormStart}
               onChange={(e) => setAddressDetail(e.target.value)}
-              placeholder="Contoh: Pondok Gede / Tebet..."
+              placeholder="Contoh: Pondok Gede / Duren Sawit / Kemang..."
               className="w-full min-h-[44px] px-3.5 py-2 bg-[#F8FAFC] border border-border rounded-button text-xs sm:text-sm text-text placeholder:text-[#526574] focus:bg-white focus:outline-none focus:ring-2 focus:ring-focus"
             />
           </div>
@@ -220,7 +259,7 @@ export const WhatsAppComposer: React.FC = () => {
             htmlFor="wa-input-issue"
             className="block text-xs font-bold text-primary-900"
           >
-            Catatan Gejala / Merek Unit <span className="font-normal text-text-muted">(Opsional)</span>
+            Catatan Gejala / Tipe Unit <span className="font-normal text-text-muted">(Opsional)</span>
           </label>
           <input
             id="wa-input-issue"
@@ -228,7 +267,7 @@ export const WhatsAppComposer: React.FC = () => {
             value={issueDetail}
             onFocus={notifyFormStart}
             onChange={(e) => setIssueDetail(e.target.value)}
-            placeholder="Contoh: Kulkas 2 pintu tidak dingin / Mesin cuci bocor..."
+            placeholder="Contoh: Kulkas 2 pintu tidak dingin / Mesin cuci front loading error..."
             className="w-full min-h-[44px] px-3.5 py-2 bg-[#F8FAFC] border border-border rounded-button text-xs sm:text-sm text-text placeholder:text-[#526574] focus:bg-white focus:outline-none focus:ring-2 focus:ring-focus"
           />
         </div>
@@ -286,6 +325,14 @@ export const WhatsAppComposer: React.FC = () => {
             </dd>
           </div>
         </dl>
+
+        {/* Transparent Pre-Booking Fee & Confirmation Info */}
+        <div className="bg-white border border-border rounded-subtle p-3.5 space-y-1 text-xs">
+          <p className="font-bold text-primary-900">Info Biaya &amp; Konfirmasi Teknisi:</p>
+          <p className="text-text-muted leading-relaxed">
+            Biaya kunjungan <strong className="text-primary-900">{servicePricing.visitFeeFormatted}</strong>, atau kunjungan &amp; servis <strong className="text-primary-900">{servicePricing.visitAndServiceFeeFormatted}</strong> ({servicePricing.sparepartNote}). {servicePricing.confirmationNote}
+          </p>
+        </div>
 
         <Button
           variant="whatsapp"

@@ -3,7 +3,7 @@
 import React, { useState, useRef } from 'react';
 import Image from 'next/image';
 import { Button, WhatsAppIcon } from '@/components/ui/Button';
-import { businessInfo } from '@/lib/content/business';
+import { businessInfo, servicePricing } from '@/lib/content/business';
 import { generateWhatsAppUrl } from '@/lib/whatsapp';
 
 type HeroFocusId = 'kulkas' | 'mesin-cuci' | 'jual-beli';
@@ -82,7 +82,7 @@ const HERO_FOCUS_MODES: HeroFocusItem[] = [
     id: 'jual-beli',
     tabLabel: 'Tukar Tambah Baru & Bekas',
     shortTag: 'Menerima Tukar Tambah Baru & Bekas',
-    scopeTitle: 'Layanan Transaksi Unit di Bekasi, Jaktim, Jaksel & Depok:',
+    scopeTitle: 'Layanan Transaksi Unit di Bekasi, Jaktim & Jaksel:',
     scopeItems: [
       'Menerima Tukar Tambah Unit Baru & Bekas',
       'Terima Beli Kulkas & Mesin Cuci Bekas',
@@ -149,7 +149,7 @@ export const HeroSection: React.FC = () => {
               </div>
 
               <p className="text-base sm:text-lg text-text-muted leading-relaxed max-w-2xl">
-                Layanan teknisi panggilan langsung ke tempat untuk perbaikan kulkas (1 pintu, 2 pintu, side by side, freezer, showcase, chiller) dan mesin cuci segala jenis di wilayah Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.
+                Layanan teknisi panggilan langsung ke tempat untuk perbaikan kulkas dan mesin cuci (spesialis LG, Samsung, Electrolux &amp; berbagai merek lainnya) di wilayah Bekasi, Jakarta Timur, dan Jakarta Selatan.
               </p>
             </div>
 
@@ -221,6 +221,18 @@ export const HeroSection: React.FC = () => {
                   ))}
                 </ul>
               </div>
+            </div>
+
+            {/* Transparent Standard Pricing Callout (Pre-Qualification Before Click) */}
+            <div className="bg-white border border-border rounded-subtle px-4 py-3 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs">
+              <span className="font-bold text-primary-900">
+                Biaya Kunjungan: <span className="tabular-nums">{servicePricing.visitFeeFormatted}</span>
+              </span>
+              <span className="text-text-muted hidden sm:inline">|</span>
+              <span className="font-bold text-emerald-800">
+                Kunjungan &amp; Servis: <span className="tabular-nums">{servicePricing.visitAndServiceFeeFormatted}</span>{' '}
+                <span className="font-normal text-text-muted">({servicePricing.sparepartNote})</span>
+              </span>
             </div>
 
             {/* Primary & Secondary Action Buttons */}
@@ -341,7 +353,7 @@ export const HeroSection: React.FC = () => {
               Wilayah Operasional
             </dt>
             <dd className="text-sm font-bold text-primary-900">
-              Bekasi, Jaktim, Jaksel &amp; Depok
+              Bekasi, Jaktim &amp; Jaksel
             </dd>
             <dd className="text-xs text-text-muted">
               {businessInfo.operatingHours}
@@ -350,13 +362,13 @@ export const HeroSection: React.FC = () => {
 
           <div className="space-y-1 lg:border-l lg:border-border lg:pl-6">
             <dt className="text-xs font-bold text-primary-700">
-              Transparansi Pengerjaan
+              Transparansi Biaya
             </dt>
-            <dd className="text-sm font-bold text-primary-900">
-              Cek Fisik di Hadapan Anda
+            <dd className="text-sm font-bold text-primary-900 tabular-nums">
+              Kunjungan Rp 175 rb | Servis Rp 250 rb
             </dd>
             <dd className="text-xs text-text-muted">
-              Rincian biaya disepakati bersama sebelum penggantian komponen
+              Di luar sparepart jika ada penggantian; teknisi konfirmasi jam kunjungan
             </dd>
           </div>
 

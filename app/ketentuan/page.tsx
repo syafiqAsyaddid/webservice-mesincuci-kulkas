@@ -48,7 +48,7 @@ export default function KetentuanPage() {
             Ketentuan Layanan
           </h1>
           <p className="text-sm text-text-muted">
-            Terakhir diperbarui: 12 Oktober 2026
+            Terakhir diperbarui: 8 Desember 2026
           </p>
         </div>
 
@@ -57,23 +57,26 @@ export default function KetentuanPage() {
             1. Ruang Lingkup Layanan
           </h2>
           <p className="text-sm text-text-muted leading-relaxed">
-            Layanan kami mencakup jasa pemeriksaan fisik, perawatan, perbaikan, serta jual beli dan tukar tambah perangkat kulkas (1 pintu, 2 pintu, side-by-side, freezer, showcase, chiller) serta mesin cuci segala jenis secara panggilan ke lokasi pelanggan di wilayah operasional kami (Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok) yang telah dikonfirmasi.
+            Layanan kami mencakup jasa pemeriksaan fisik, perawatan, perbaikan, serta jual beli dan tukar tambah perangkat kulkas (1 pintu, 2 pintu, side-by-side, freezer, showcase, chiller) serta mesin cuci segala jenis secara panggilan ke lokasi pelanggan di wilayah operasional kami (Bekasi, Jakarta Timur, dan Jakarta Selatan) yang telah dikonfirmasi.
           </p>
         </section>
 
         <section className="space-y-3">
           <h2 className="text-xl font-bold text-primary-900">
-            2. Biaya Pemeriksaan & Pembatalan
+            2. Biaya Kunjungan, Jasa Servis &amp; Pembatalan
           </h2>
           <p className="text-sm text-text-muted leading-relaxed">
-            Untuk menjaga keadilan operasional dan transportasi teknisi:
+            Rincian tarif standar kunjungan dan pengerjaan di lokasi kami infokan di awal agar transparan:
           </p>
           <ul className="list-disc pl-5 text-sm text-text-muted space-y-1.5">
             <li>
-              Jika teknisi telah tiba di lokasi dan melakukan pembongkaran pemeriksaan namun pelanggan memutuskan untuk tidak melanjutkan perbaikan, hanya dikenakan biaya jasa pengecekan dan transportasi standar yang telah disepakati sebelum kunjungan.
+              Biaya kunjungan dan pemeriksaan di lokasi sebesar Rp 175.000 apabila pelanggan memutuskan untuk tidak melanjutkan perbaikan setelah pengecekan selesai.
             </li>
             <li>
-              Jika perbaikan dilanjutkan dan disepakati, biaya pengecekan sudah termasuk dalam total paket biaya perbaikan yang tertera pada nota.
+              Untuk pengerjaan servis di lokasi, biaya kunjungan dan jasa servis sebesar Rp 250.000 di luar harga sparepart apabila nanti ada komponen yang perlu diganti.
+            </li>
+            <li>
+              Setelah jadwal dipesan, teknisi akan mengonfirmasi ulang waktu/jam kunjungannya sebelum berangkat menuju alamat Anda.
             </li>
           </ul>
         </section>

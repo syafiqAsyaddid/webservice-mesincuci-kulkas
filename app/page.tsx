@@ -1,12 +1,15 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
 import { Button, WhatsAppIcon } from '@/components/ui/Button';
 import { Accordion } from '@/components/ui/Accordion';
 import { JsonLd } from '@/components/seo/JsonLd';
-import { businessInfo } from '@/lib/content/business';
+import { businessInfo, servicePricing } from '@/lib/content/business';
 import { servicesData, priorityIssues } from '@/lib/content/services';
 import { regionsData } from '@/lib/content/regions';
+import { priorityBrands } from '@/lib/content/brands';
 import { faqData } from '@/lib/content/faq';
 import { generateWhatsAppUrl } from '@/lib/whatsapp';
 import { buildPageMetadata, buildFaqJsonLd } from '@/lib/seo';
@@ -17,9 +20,9 @@ import { CommonIssuesChips } from '@/components/sections/CommonIssuesChips';
 import { JabodetabekMapSection } from '@/components/sections/JabodetabekMapSection';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: `${businessInfo.name} | Jasa Service Kulkas & Mesin Cuci Panggilan Bekasi, Jaktim, Jaksel & Depok`,
+  title: `${businessInfo.name} | Jasa Service Kulkas & Mesin Cuci Panggilan Bekasi, Jaktim & Jaksel`,
   description:
-    "D'cool technical service melayani service dan perbaikan panggilan serta tukar tambah baru dan bekas untuk kulkas (1 pintu, 2 pintu, side by side, freezer, showcase, chiller) dan mesin cuci segala jenis di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.",
+    "D'cool technical service melayani service dan perbaikan panggilan kulkas & mesin cuci LG, Samsung, Electrolux, serta merek lainnya di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.",
   path: '/',
   ogImage: '/images/kulkas-manifold-kompresor.jpg',
 });
@@ -38,7 +41,98 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2.5 Seksi Menerima Tukar Tambah Baru & Bekas */}
+      {/* 2.5 Seksi Transparansi Biaya & Fokus Merek Prioritas */}
+      <section className="py-16 sm:py-20 bg-white border-t border-border">
+        <div className="max-w-container mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          {/* Left 5 Columns: Standard Visit & Service Fee Ledger */}
+          <div className="lg:col-span-5 bg-[#0E2A47] text-white rounded-card p-6 sm:p-8 space-y-5">
+            <div className="space-y-1.5 pb-4 border-b border-white/15">
+              <p className="text-xs font-bold uppercase tracking-wider text-emerald-300">
+                Informasi Biaya di Awal
+              </p>
+              <h2 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+                Tarif Kunjungan &amp; Jasa Servis Transparan
+              </h2>
+            </div>
+
+            <dl className="divide-y divide-white/15 text-xs sm:text-sm">
+              <div className="py-3 flex items-baseline justify-between gap-4">
+                <div>
+                  <dt className="font-semibold text-white">Biaya Kunjungan / Pengecekan</dt>
+                  <dd className="text-[11px] text-slate-300 mt-0.5">
+                    Apabila perbaikan tidak dilanjutkan di lokasi
+                  </dd>
+                </div>
+                <dd className="text-base sm:text-lg font-extrabold text-white tabular-nums flex-shrink-0">
+                  {servicePricing.visitFeeFormatted}
+                </dd>
+              </div>
+
+              <div className="py-3 flex items-baseline justify-between gap-4">
+                <div>
+                  <dt className="font-semibold text-white">Biaya Kunjungan &amp; Jasa Servis</dt>
+                  <dd className="text-[11px] text-slate-300 mt-0.5">
+                    Di luar sparepart jika nanti ada yang perlu diganti
+                  </dd>
+                </div>
+                <dd className="text-base sm:text-lg font-extrabold text-emerald-300 tabular-nums flex-shrink-0">
+                  {servicePricing.visitAndServiceFeeFormatted}
+                </dd>
+              </div>
+            </dl>
+
+            <p className="text-xs text-slate-300 leading-relaxed pt-1 border-t border-white/15">
+              {servicePricing.confirmationNote}
+            </p>
+          </div>
+
+          {/* Right 7 Columns: Priority Brand Specialization Directory */}
+          <div className="lg:col-span-7 space-y-5">
+            <div className="space-y-1.5">
+              <p className="text-xs font-bold uppercase tracking-wider text-primary-700">
+                Spesialis Merek Prioritas (Bekasi, Jaktim &amp; Jaksel)
+              </p>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-primary-900 tracking-tight">
+                Penanganan Unit LG, Samsung &amp; Electrolux
+              </h2>
+              <p className="text-sm text-text-muted leading-relaxed">
+                Teknisi kami rutin menangani kulkas inverter, side-by-side, serta mesin cuci front loading dan top loading untuk merek berikut, maupun merek rumah tangga &amp; komersial lainnya:
+              </p>
+            </div>
+
+            <div className="bg-white rounded-card border border-border divide-y divide-border overflow-hidden">
+              {priorityBrands.map((brand) => (
+                <Link
+                  key={brand.slug}
+                  href={`/merek/${brand.slug}`}
+                  className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#F8FAFC] transition-colors group"
+                >
+                  <div className="space-y-1">
+                    <div className="flex items-center gap-2.5">
+                      <span className="text-base sm:text-lg font-extrabold text-primary-900 group-hover:text-primary-700">
+                        Service Kulkas &amp; Mesin Cuci {brand.name}
+                      </span>
+                    </div>
+                    <p className="text-xs text-text-muted">
+                      {brand.tagline} • {brand.kulkasFocus.models[0]}, {brand.mesinCuciFocus.models[0]}
+                    </p>
+                  </div>
+                  <span className="min-h-[44px] inline-flex items-center gap-1.5 text-xs font-bold text-primary-800 group-hover:text-primary-900 flex-shrink-0">
+                    <span>Lihat Detail {brand.name}</span>
+                    <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+
+            <p className="text-xs text-text-muted leading-relaxed">
+              Melayani juga Sharp, Panasonic, Polytron, Aqua, Modena, Bosch, Toshiba, Gea &amp; RSA. {businessInfo.name} adalah layanan panggilan independen dan bukan pusat servis resmi merek tertentu.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* 2.6 Seksi Menerima Tukar Tambah Baru & Bekas */}
       <section id="jual-beli-tukar-tambah" className="py-20 sm:py-28 bg-[#F8FAFC] border-t border-border">
         <div className="max-w-container mx-auto px-4 sm:px-6 lg:px-8">
           <TradeInSection variant="compact" />
@@ -58,7 +152,7 @@ export default function HomePage() {
               </p>
             </div>
             <div className="lg:col-span-5 lg:text-right text-xs text-text-muted">
-              <span>Seluruh tindakan perbaikan wajib melalui persetujuan rincian biaya di lokasi.</span>
+              <span>Biaya kunjungan Rp 175.000 | Kunjungan &amp; servis Rp 250.000 di luar sparepart.</span>
             </div>
           </div>
 
@@ -71,10 +165,10 @@ export default function HomePage() {
                 </span>
                 <div className="space-y-1.5">
                   <h3 className="text-lg font-bold text-primary-900">
-                    Hubungi Teknisi &amp; Kirim Lokasi via WhatsApp
+                    Kirim Merek, Keluhan &amp; Lokasi via WhatsApp
                   </h3>
                   <p className="text-sm text-text-muted leading-relaxed">
-                    Sampaikan merek perangkat, keluhan yang dialami (misalnya kulkas tidak dingin atau mesin cuci macet), serta alamat Anda di wilayah operasional kami (Bekasi, Jakarta Timur, Jakarta Selatan, atau Depok).
+                    Sampaikan merek perangkat (misalnya LG, Samsung, Electrolux), keluhan yang dialami, serta alamat Anda di wilayah fokus operasional kami (Bekasi, Jakarta Timur, atau Jakarta Selatan).
                   </p>
                 </div>
               </div>
@@ -85,10 +179,10 @@ export default function HomePage() {
                 </span>
                 <div className="space-y-1.5">
                   <h3 className="text-lg font-bold text-primary-900">
-                    Konfirmasi Rute &amp; Jadwal Kedatangan
+                    Info Biaya Standar &amp; Konfirmasi Jam Kunjungan
                   </h3>
                   <p className="text-sm text-text-muted leading-relaxed">
-                    Teknisi mengonfirmasi jam kedatangan dan ketersediaan slot kunjungan sebelum berangkat menuju alamat Anda.
+                    Kami menginformasikan biaya kunjungan &amp; servis {servicePricing.visitAndServiceFeeFormatted} ({servicePricing.sparepartNote}) atau biaya kunjungan {servicePricing.visitFeeFormatted}, lalu teknisi mengonfirmasi ulang waktu/jam kunjungannya sebelum berangkat.
                   </p>
                 </div>
               </div>
@@ -186,7 +280,7 @@ export default function HomePage() {
                 Jadwalkan Kunjungan Teknisi ke Lokasi Anda
               </h2>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Tim teknisi <strong className="text-white font-semibold">{businessInfo.name}</strong> siap melayani area Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok. Kirimkan pesan sekarang untuk mengatur waktu pemeriksaan yang nyaman.
+                Tim teknisi <strong className="text-white font-semibold">{businessInfo.name}</strong> siap melayani area Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan {servicePricing.visitFeeFormatted}, kunjungan &amp; servis {servicePricing.visitAndServiceFeeFormatted} ({servicePricing.sparepartNote}).
               </p>
             </div>
 

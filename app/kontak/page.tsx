@@ -6,7 +6,7 @@ import { ChevronRight, ArrowRight, Phone } from 'lucide-react';
 import { Button, WhatsAppIcon } from '@/components/ui/Button';
 import { WhatsAppComposer } from '@/components/sections/WhatsAppComposer';
 import { JsonLd } from '@/components/seo/JsonLd';
-import { businessInfo } from '@/lib/content/business';
+import { businessInfo, servicePricing } from '@/lib/content/business';
 import { regionsData } from '@/lib/content/regions';
 import { generateWhatsAppUrl } from '@/lib/whatsapp';
 import { buildPageMetadata, buildBreadcrumbJsonLd } from '@/lib/seo';
@@ -14,7 +14,7 @@ import { buildPageMetadata, buildBreadcrumbJsonLd } from '@/lib/seo';
 export const metadata: Metadata = buildPageMetadata({
   title: `Hubungi Kami - ${businessInfo.name}`,
   description:
-    'Kontak resmi service dan perbaikan serta tukar tambah baru dan bekas untuk kulkas dan mesin cuci panggilan wilayah Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok. Hubungi via WhatsApp untuk pemesanan jadwal teknisi.',
+    'Kontak resmi service dan perbaikan serta tukar tambah baru dan bekas untuk kulkas dan mesin cuci panggilan wilayah Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
   path: '/kontak',
 });
 
@@ -55,16 +55,16 @@ export default function KontakPage() {
             <span className="text-primary-700">Penjadwalan Teknisi.</span>
           </h1>
           <p className="text-base sm:text-lg text-text-muted leading-relaxed">
-            Kami siap membantu service dan perbaikan serta tukar tambah baru dan bekas untuk kulkas dan mesin cuci Anda di area Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.
+            Kami siap membantu service dan perbaikan serta tukar tambah baru dan bekas untuk kulkas dan mesin cuci Anda (LG, Samsung, Electrolux &amp; lainnya) di area Bekasi, Jakarta Timur, dan Jakarta Selatan.
           </p>
         </div>
 
         <div className="lg:col-span-5 lg:border-l lg:border-border lg:pl-8 space-y-2 text-xs sm:text-sm text-text-muted">
           <p className="font-semibold text-primary-900">
-            Respon Langsung oleh Tim Operasional
+            Info Biaya &amp; Konfirmasi Teknisi
           </p>
           <p className="leading-relaxed">
-            Setiap pesan yang masuk ditangani langsung untuk mengonfirmasi ketersediaan slot rute harian serta perkiraan biaya sebelum keberangkatan.
+            Biaya kunjungan <strong className="text-primary-900">{servicePricing.visitFeeFormatted}</strong>, atau kunjungan &amp; servis <strong className="text-primary-900">{servicePricing.visitAndServiceFeeFormatted}</strong> ({servicePricing.sparepartNote}). {servicePricing.confirmationNote}
           </p>
         </div>
       </div>

@@ -31,19 +31,23 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     template: `%s | ${businessInfo.name}`,
-    default: `${businessInfo.name} - Service Kulkas & Mesin Cuci Panggilan Bekasi, Jakarta & Depok`,
+    default: `${businessInfo.name} - Service Kulkas & Mesin Cuci Panggilan Bekasi, Jakarta Timur & Jakarta Selatan`,
   },
   description:
-    'Layanan teknisi panggilan untuk perbaikan kulkas (1 pintu, 2 pintu, side-by-side, freezer, showcase, chiller) dan mesin cuci segala jenis di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok. Menerima tukar tambah unit baru dan bekas.',
+    'Layanan teknisi panggilan independen untuk perbaikan kulkas dan mesin cuci LG, Samsung, Electrolux, serta merek lainnya di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
   keywords: [
     'service kulkas bekasi',
     'service kulkas jakarta timur',
     'service kulkas jakarta selatan',
-    'service kulkas depok',
     'service mesin cuci bekasi',
     'service mesin cuci jakarta timur',
     'service mesin cuci jakarta selatan',
-    'service mesin cuci depok',
+    'service kulkas lg',
+    'service kulkas samsung',
+    'service kulkas electrolux',
+    'service mesin cuci lg',
+    'service mesin cuci samsung',
+    'service mesin cuci electrolux',
     'jasa perbaikan kulkas panggilan',
     'jasa servis mesin cuci panggilan',
     'tukar tambah kulkas dan mesin cuci',
@@ -59,7 +63,7 @@ export const metadata: Metadata = {
     siteName: businessInfo.name,
     title: `${businessInfo.name} - Service Kulkas & Mesin Cuci Panggilan`,
     description:
-      'Pemeriksaan dan perbaikan langsung di lokasi untuk kulkas, freezer, showcase, dan mesin cuci di Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok. Menerima tukar tambah baru dan bekas.',
+      'Pemeriksaan dan perbaikan langsung di lokasi untuk kulkas, freezer, showcase, dan mesin cuci (LG, Samsung, Electrolux & lainnya) di Bekasi, Jakarta Timur, dan Jakarta Selatan. Menerima tukar tambah baru dan bekas.',
     images: [
       {
         url: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
@@ -73,7 +77,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `${businessInfo.name} - Service Kulkas & Mesin Cuci Panggilan`,
     description:
-      'Perbaikan kulkas dan mesin cuci langsung di tempat wilayah Bekasi, Jakarta Timur, Jakarta Selatan, dan Depok.',
+      'Perbaikan kulkas dan mesin cuci LG, Samsung, Electrolux langsung di tempat wilayah Bekasi, Jakarta Timur, dan Jakarta Selatan.',
     images: [`${SITE_URL}${DEFAULT_OG_IMAGE}`],
   },
   robots: {
