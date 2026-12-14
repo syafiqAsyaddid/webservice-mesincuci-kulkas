@@ -91,7 +91,7 @@ export const WilayahExplorer: React.FC<WilayahExplorerProps> = ({
               <span className="text-primary-700">Armada Teknisi Terjadwal Setiap Hari.</span>
             </h2>
             <p className="text-sm sm:text-base text-text-muted leading-relaxed">
-              Seluruh pemberangkatan teknisi panggilan maupun pengantaran unit jual-beli dan tukar tambah dikoordinasikan langsung dari workshop resmi kami di <strong className="text-text font-semibold">{businessInfo.address}</strong>.
+              Seluruh pemberangkatan teknisi panggilan maupun pengantaran unit jual-beli dan tukar tambah dikoordinasikan langsung dari workshop utama kami di <strong className="text-text font-semibold">{businessInfo.address}</strong>.
             </p>
           </div>
 

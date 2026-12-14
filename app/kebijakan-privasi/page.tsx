@@ -61,7 +61,7 @@ export default function KebijakanPrivasiPage() {
           </p>
           <ul className="list-disc pl-5 text-sm text-text-muted space-y-1.5">
             <li>
-              <strong>Data Komunikasi WhatsApp:</strong> Nama, nomor telepon, alamat rumah, serta detail kendala perangkat yang Anda bagikan secara sukarela saat berinteraksi dengan nomor WhatsApp resmi kami.
+              <strong>Data Komunikasi WhatsApp:</strong> Nama, nomor telepon, alamat rumah, serta detail kendala perangkat yang Anda bagikan secara sukarela saat berinteraksi dengan nomor WhatsApp utama kami.
             </li>
             <li>
               <strong>Data Teknis Situs:</strong> Informasi penggunaan agregat seperti jenis peramban (browser), halaman yang dikunjungi, dan interaksi tombol (seperti klik tombol WhatsApp atau pemilihan rute wilayah) melalui alat analitik web standar.
@@ -107,7 +107,7 @@ export default function KebijakanPrivasiPage() {
             5. Kontak Terkait Privasi
           </h2>
           <p className="text-sm text-text-muted leading-relaxed">
-            Jika Anda memiliki pertanyaan mengenai penggunaan data atau ingin meminta penghapusan riwayat chat pemesanan Anda dari catatan operasional kami, hubungi customer care kami melalui nomor WhatsApp resmi yang tercantum di website ini.
+            Jika Anda memiliki pertanyaan mengenai penggunaan data atau ingin meminta penghapusan riwayat chat pemesanan Anda dari catatan operasional kami, hubungi customer care kami melalui nomor WhatsApp utama yang tercantum di website ini.
           </p>
         </section>
       </article>

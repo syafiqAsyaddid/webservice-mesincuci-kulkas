@@ -24,7 +24,7 @@ import {
 export const metadata: Metadata = buildPageMetadata({
   title: 'Jasa Service Mesin Cuci Panggilan Bekasi, Jaktim & Jaksel (LG, Samsung, Electrolux)',
   description:
-    'Layanan service mesin cuci panggilan langsung ke rumah atau laundry untuk unit LG, Samsung, Electrolux & lainnya (front loading, top loading, 2 tabung, dryer) di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
+    'Layanan service mesin cuci panggilan langsung ke rumah atau laundry untuk unit LG, Samsung, Electrolux & lainnya (front loading, top loading, 2 tabung, dryer) di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000 dengan estimasi perbaikan transparan di lokasi.',
   path: '/layanan/service-mesin-cuci',
   ogImage: '/images/mesincuci-bongkar-unit.jpg',
   keywords: [
@@ -185,10 +185,10 @@ export default function ServiceMesinCuciPage() {
             <div>
               <dt className="text-xs text-text-muted">Biaya Standar Panggilan</dt>
               <dd className="font-bold text-emerald-800 mt-1 tabular-nums">
-                Kunjungan Rp 175 rb | Servis Rp 250 rb
+                Biaya Kunjungan Rp 175 rb
               </dd>
               <dd className="text-[11px] text-text-muted mt-0.5">
-                {servicePricing.sparepartNote}
+                Estimasi perbaikan &amp; sparepart diinfokan terbuka setelah cek di tempat
               </dd>
             </div>
           </dl>

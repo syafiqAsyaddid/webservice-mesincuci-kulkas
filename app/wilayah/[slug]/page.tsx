@@ -396,9 +396,9 @@ export default async function RegionDetailPage({ params }: PageProps) {
                 </dd>
               </div>
               <div className="flex justify-between gap-2 py-1 border-b border-white/10">
-                <dt className="text-slate-300">Kunjungan &amp; Servis</dt>
-                <dd className="font-semibold text-emerald-400 text-right tabular-nums">
-                  {servicePricing.visitAndServiceFeeFormatted} (di luar sparepart)
+                <dt className="text-slate-300">Estimasi Perbaikan</dt>
+                <dd className="font-semibold text-emerald-400 text-right">
+                  Diinfokan di Lokasi
                 </dd>
               </div>
               <div className="flex justify-between gap-2 py-1">

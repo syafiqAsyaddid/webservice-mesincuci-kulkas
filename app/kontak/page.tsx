@@ -14,7 +14,7 @@ import { buildPageMetadata, buildBreadcrumbJsonLd } from '@/lib/seo';
 export const metadata: Metadata = buildPageMetadata({
   title: `Hubungi Kami - ${businessInfo.name}`,
   description:
-    'Kontak resmi service dan perbaikan serta tukar tambah baru dan bekas untuk kulkas dan mesin cuci panggilan wilayah Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
+    'Kontak layanan service dan perbaikan serta tukar tambah baru dan bekas untuk kulkas dan mesin cuci panggilan wilayah Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000 dengan estimasi perbaikan transparan di lokasi.',
   path: '/kontak',
 });
 
@@ -51,7 +51,7 @@ export default function KontakPage() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end">
         <div className="lg:col-span-7 space-y-3">
           <h1 className="text-3xl sm:text-5xl font-extrabold text-primary-900 tracking-tight leading-[1.12]">
-            Saluran Resmi &amp;<br />
+            Saluran Utama &amp;<br />
             <span className="text-primary-700">Penjadwalan Teknisi.</span>
           </h1>
           <p className="text-base sm:text-lg text-text-muted leading-relaxed">
@@ -64,7 +64,7 @@ export default function KontakPage() {
             Info Biaya &amp; Konfirmasi Teknisi
           </p>
           <p className="leading-relaxed">
-            Biaya kunjungan <strong className="text-primary-900">{servicePricing.visitFeeFormatted}</strong>, atau kunjungan &amp; servis <strong className="text-primary-900">{servicePricing.visitAndServiceFeeFormatted}</strong> ({servicePricing.sparepartNote}). {servicePricing.confirmationNote}
+            Biaya kunjungan <strong className="text-primary-900">{servicePricing.visitFeeFormatted}</strong>, dengan estimasi biaya perbaikan dan sparepart disampaikan terbuka setelah pengecekan di lokasi. {servicePricing.confirmationNote}
           </p>
         </div>
       </div>
@@ -74,7 +74,7 @@ export default function KontakPage() {
         {/* Left 6 Columns: Official Contact Ledger & Workshop Visual */}
         <div className="lg:col-span-6 space-y-8">
           <div className="bg-white rounded-card border border-border overflow-hidden divide-y divide-border">
-            {/* Row 1: WhatsApp & Nomor Resmi */}
+            {/* Row 1: WhatsApp & Nomor Utama */}
             <div className="p-6 sm:p-8 space-y-4">
               <div className="flex items-baseline justify-between gap-2">
                 <h2 className="text-xs font-bold uppercase tracking-wider text-primary-700">
@@ -90,7 +90,7 @@ export default function KontakPage() {
                   {businessInfo.displayPhone}
                 </p>
                 <p className="text-xs sm:text-sm text-text-muted leading-relaxed">
-                  Saluran resmi untuk pelaporan gejala kerusakan, pengiriman titik lokasi (share location), serta penawaran jual-beli atau tukar tambah unit.
+                  Saluran utama untuk pelaporan gejala kerusakan, pengiriman titik lokasi (share location), serta penawaran jual-beli atau tukar tambah unit.
                 </p>
               </div>
 

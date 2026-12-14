@@ -13,11 +13,11 @@ export const businessInfo: BusinessConfig = {
 export const servicePricing = {
   visitFee: 175000,
   visitFeeFormatted: 'Rp 175.000',
-  visitAndServiceFee: 250000,
-  visitAndServiceFeeFormatted: 'Rp 250.000',
   sparepartNote: 'di luar sparepart jika ada komponen yang perlu diganti',
+  estimationNote:
+    'Estimasi biaya perbaikan dan sparepart (jika ada penggantian) disampaikan terbuka di lokasi sebelum pengerjaan.',
   confirmationNote:
     'Selanjutnya teknisi akan konfirmasi ulang perihal waktu dan jam kunjungannya sebelum berangkat.',
   shortSummary:
-    'Biaya kunjungan Rp 175.000 | Biaya kunjungan & servis Rp 250.000 (di luar sparepart jika ada penggantian).',
+    'Biaya kunjungan & pengecekan Rp 175.000. Estimasi biaya perbaikan & sparepart diinfokan terbuka setelah pengecekan di lokasi.',
 } as const;

@@ -65,7 +65,7 @@ const TRANSACTION_MODES: ModeDetail[] = [
       {
         title: 'Kirim Foto Fisik & Lokasi Penjemputan',
         detail:
-          'Cukup kirimkan foto bodi luar/dalam unit beserta lokasi kecamatan Anda melalui chat WhatsApp resmi kami.',
+          'Cukup kirimkan foto bodi luar/dalam unit beserta lokasi kecamatan Anda melalui chat WhatsApp utama kami.',
       },
       {
         title: 'Penaksiran Harga Terbuka & Transparan',

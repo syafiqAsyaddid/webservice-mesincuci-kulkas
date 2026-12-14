@@ -63,17 +63,17 @@ export default function KetentuanPage() {
 
         <section className="space-y-3">
           <h2 className="text-xl font-bold text-primary-900">
-            2. Biaya Kunjungan, Jasa Servis &amp; Pembatalan
+            2. Biaya Kunjungan, Estimasi Perbaikan &amp; Pembatalan
           </h2>
           <p className="text-sm text-text-muted leading-relaxed">
-            Rincian tarif standar kunjungan dan pengerjaan di lokasi kami infokan di awal agar transparan:
+            Rincian standar biaya kunjungan dan pengerjaan di lokasi kami infokan di awal agar transparan:
           </p>
           <ul className="list-disc pl-5 text-sm text-text-muted space-y-1.5">
             <li>
-              Biaya kunjungan dan pemeriksaan di lokasi sebesar Rp 175.000 apabila pelanggan memutuskan untuk tidak melanjutkan perbaikan setelah pengecekan selesai.
+              Biaya kunjungan dan pemeriksaan di lokasi sebesar Rp 175.000 untuk pengecekan fisik perangkat langsung oleh teknisi.
             </li>
             <li>
-              Untuk pengerjaan servis di lokasi, biaya kunjungan dan jasa servis sebesar Rp 250.000 di luar harga sparepart apabila nanti ada komponen yang perlu diganti.
+              Rincian estimasi biaya perbaikan dan harga sparepart (apabila ada komponen yang perlu diganti) disampaikan secara terbuka setelah pengecekan selesai dan hanya dikerjakan atas persetujuan pelanggan.
             </li>
             <li>
               Setelah jadwal dipesan, teknisi akan mengonfirmasi ulang waktu/jam kunjungannya sebelum berangkat menuju alamat Anda.

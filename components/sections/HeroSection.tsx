@@ -229,9 +229,8 @@ export const HeroSection: React.FC = () => {
                 Biaya Kunjungan: <span className="tabular-nums">{servicePricing.visitFeeFormatted}</span>
               </span>
               <span className="text-text-muted hidden sm:inline">|</span>
-              <span className="font-bold text-emerald-800">
-                Kunjungan &amp; Servis: <span className="tabular-nums">{servicePricing.visitAndServiceFeeFormatted}</span>{' '}
-                <span className="font-normal text-text-muted">({servicePricing.sparepartNote})</span>
+              <span className="font-medium text-text-muted">
+                Estimasi perbaikan &amp; sparepart diinfokan terbuka setelah cek di lokasi
               </span>
             </div>
 
@@ -338,7 +337,7 @@ export const HeroSection: React.FC = () => {
         <dl className="pt-8 border-t border-border grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
           <div className="space-y-1">
             <dt className="text-xs font-bold text-primary-700">
-              Basis Workshop Resmi
+              Basis Workshop Utama
             </dt>
             <dd className="text-sm font-bold text-primary-900">
               Pondok Gede, Kota Bekasi
@@ -365,10 +364,10 @@ export const HeroSection: React.FC = () => {
               Transparansi Biaya
             </dt>
             <dd className="text-sm font-bold text-primary-900 tabular-nums">
-              Kunjungan Rp 175 rb | Servis Rp 250 rb
+              Biaya Kunjungan Rp 175 rb
             </dd>
             <dd className="text-xs text-text-muted">
-              Di luar sparepart jika ada penggantian; teknisi konfirmasi jam kunjungan
+              Estimasi perbaikan &amp; sparepart disepakati terbuka di lokasi; teknisi konfirmasi jam kunjungan
             </dd>
           </div>
 

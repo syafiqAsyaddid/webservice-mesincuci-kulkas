@@ -24,7 +24,7 @@ import {
 export const metadata: Metadata = buildPageMetadata({
   title: 'Jasa Service Kulkas Panggilan Bekasi, Jaktim & Jaksel (LG, Samsung, Electrolux)',
   description:
-    'Layanan service kulkas panggilan langsung di tempat untuk kulkas LG, Samsung, Electrolux, Sharp & lainnya (1/2 pintu, inverter, side by side, freezer, showcase) di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
+    'Layanan service kulkas panggilan langsung di tempat untuk kulkas LG, Samsung, Electrolux, Sharp & lainnya (1/2 pintu, inverter, side by side, freezer, showcase) di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000 dengan estimasi perbaikan transparan di lokasi.',
   path: '/layanan/service-kulkas',
   ogImage: '/images/kulkas-manifold-kompresor.jpg',
   keywords: [
@@ -185,10 +185,10 @@ export default function ServiceKulkasPage() {
             <div>
               <dt className="text-xs text-text-muted">Biaya Standar Panggilan</dt>
               <dd className="font-bold text-emerald-800 mt-1 tabular-nums">
-                Kunjungan Rp 175 rb | Servis Rp 250 rb
+                Biaya Kunjungan Rp 175 rb
               </dd>
               <dd className="text-[11px] text-text-muted mt-0.5">
-                {servicePricing.sparepartNote}
+                Estimasi perbaikan &amp; sparepart diinfokan terbuka setelah cek di tempat
               </dd>
             </div>
           </dl>

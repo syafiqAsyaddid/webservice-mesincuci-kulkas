@@ -330,7 +330,7 @@ export const WhatsAppComposer: React.FC = () => {
         <div className="bg-white border border-border rounded-subtle p-3.5 space-y-1 text-xs">
           <p className="font-bold text-primary-900">Info Biaya &amp; Konfirmasi Teknisi:</p>
           <p className="text-text-muted leading-relaxed">
-            Biaya kunjungan <strong className="text-primary-900">{servicePricing.visitFeeFormatted}</strong>, atau kunjungan &amp; servis <strong className="text-primary-900">{servicePricing.visitAndServiceFeeFormatted}</strong> ({servicePricing.sparepartNote}). {servicePricing.confirmationNote}
+            Biaya kunjungan <strong className="text-primary-900">{servicePricing.visitFeeFormatted}</strong>, estimasi biaya perbaikan dan sparepart diinfokan terbuka setelah pengecekan di tempat. {servicePricing.confirmationNote}
           </p>
         </div>
 

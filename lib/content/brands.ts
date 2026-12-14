@@ -43,7 +43,7 @@ export const priorityBrands: PriorityBrand[] = [
       'Sering menangani kode kendala umum mesin cuci LG seperti OE (saluran/pompa pembuangan), dE (kunci pintu), PE (sensor level air), dan LE (beban motor), maupun pengecekan modul & kompresor kulkas LG Inverter.',
     seoTitle: 'Jasa Service Kulkas & Mesin Cuci LG Panggilan Bekasi, Jaktim & Jaksel',
     seoDescription:
-      'Teknisi panggilan independen spesialis perbaikan kulkas LG Inverter, Side-by-Side, serta mesin cuci LG Direct Drive & Top Loading di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
+      'Teknisi panggilan independen spesialis perbaikan kulkas LG Inverter, Side-by-Side, serta mesin cuci LG Direct Drive & Top Loading di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, estimasi biaya perbaikan transparan setelah pengecekan langsung di tempat.',
     seoKeywords: [
       'service kulkas lg bekasi',
       'service kulkas lg jakarta timur',
@@ -96,7 +96,7 @@ export const priorityBrands: PriorityBrand[] = [
       'Terbiasa memeriksa gejala kode umum mesin cuci Samsung (4E pasokan air, 5E pembuangan air, dE pengunci pintu, UE ketidakseimbangan drum) serta diagnosa jalur defrost dan modul pada kulkas Digital Inverter.',
     seoTitle: 'Jasa Service Kulkas & Mesin Cuci Samsung Panggilan Bekasi, Jaktim & Jaksel',
     seoDescription:
-      'Teknisi panggilan independen untuk perbaikan kulkas Samsung Digital Inverter, Twin Cooling, dan mesin cuci Samsung EcoBubble / Top Loading di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
+      'Teknisi panggilan independen untuk perbaikan kulkas Samsung Digital Inverter, Twin Cooling, dan mesin cuci Samsung EcoBubble / Top Loading di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, estimasi biaya perbaikan transparan setelah pengecekan langsung di tempat.',
     seoKeywords: [
       'service kulkas samsung bekasi',
       'service kulkas samsung jakarta timur',
@@ -149,7 +149,7 @@ export const priorityBrands: PriorityBrand[] = [
       'Menangani keluhan kode error umum mesin cuci Electrolux seperti E10 (aliran air masuk), E20 (saluran buang / drain pump), E40 (pengunci pintu), serta kendala pemanas pada dryer dan kulkas NutriFresh.',
     seoTitle: 'Jasa Service Kulkas, Mesin Cuci & Dryer Electrolux Bekasi, Jaktim & Jaksel',
     seoDescription:
-      'Teknisi panggilan independen spesialis mesin cuci Electrolux Front Loading, Dryer pengering, serta kulkas NutriFresh di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
+      'Teknisi panggilan independen spesialis mesin cuci Electrolux Front Loading, Dryer pengering, serta kulkas NutriFresh di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, estimasi biaya perbaikan transparan setelah pengecekan langsung di tempat.',
     seoKeywords: [
       'service mesin cuci electrolux bekasi',
       'service mesin cuci electrolux jakarta timur',

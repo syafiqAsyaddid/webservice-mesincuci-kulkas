@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     default: `${businessInfo.name} - Service Kulkas & Mesin Cuci Panggilan Bekasi, Jakarta Timur & Jakarta Selatan`,
   },
   description:
-    'Layanan teknisi panggilan independen untuk perbaikan kulkas dan mesin cuci LG, Samsung, Electrolux, serta merek lainnya di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.',
+    'Layanan teknisi panggilan independen untuk perbaikan kulkas dan mesin cuci LG, Samsung, Electrolux, serta merek lainnya di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000 dengan estimasi perbaikan transparan di lokasi.',
   keywords: [
     'service kulkas bekasi',
     'service kulkas jakarta timur',

@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return buildPageMetadata({
     title: `${issue.title} - Penyebab & Solusi Service Panggilan`,
-    description: `${issue.symptomSummary} Hubungi teknisi panggilan independen di area Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.`,
+    description: `${issue.symptomSummary} Hubungi teknisi panggilan independen di area Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000 dengan estimasi perbaikan transparan di lokasi.`,
     path: `/kerusakan/${issue.slug}`,
     ogImage: issue.imagePath,
   });
@@ -353,9 +353,9 @@ export default async function IssueDetailPage({ params }: PageProps) {
                   </span>
                 </div>
                 <div className="flex items-center justify-between gap-2">
-                  <span>Kunjungan &amp; Servis:</span>
-                  <span className="font-bold text-emerald-800 tabular-nums text-right">
-                    {servicePricing.visitAndServiceFeeFormatted} (di luar sparepart)
+                  <span>Estimasi Perbaikan:</span>
+                  <span className="font-bold text-emerald-800 text-right">
+                    Transparan di Lokasi
                   </span>
                 </div>
                 <div className="flex items-center justify-between">

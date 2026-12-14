@@ -29,9 +29,9 @@ export const faqData: FAQItem[] = [
   },
   {
     id: 'faq-biaya-cek',
-    question: 'Berapa biaya kunjungan dan biaya jasa servis teknisi?',
+    question: 'Berapa biaya kunjungan dan pengecekan teknisi?',
     answer:
-      'Untuk layanan panggilan standar, biaya kunjungan dan pengecekan adalah Rp 175.000 apabila perbaikan tidak dilanjutkan. Jika dilanjutkan dengan pengerjaan, biaya kunjungan dan servis adalah Rp 250.000 di luar sparepart apabila nanti ada komponen yang perlu diganti. Harga sparepart selalu disampaikan dan disepakati terlebih dahulu di lokasi.',
+      'Untuk layanan panggilan standar, biaya kunjungan dan pengecekan di lokasi adalah Rp 175.000. Estimasi biaya perbaikan maupun penggantian sparepart (jika ada komponen yang perlu diganti) selalu disampaikan secara terbuka dan disepakati terlebih dahulu di lokasi sebelum dikerjakan.',
     category: 'biaya',
   },
   {

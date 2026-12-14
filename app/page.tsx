@@ -22,7 +22,7 @@ import { JabodetabekMapSection } from '@/components/sections/JabodetabekMapSecti
 export const metadata: Metadata = buildPageMetadata({
   title: `${businessInfo.name} | Jasa Service Kulkas & Mesin Cuci Panggilan Bekasi, Jaktim & Jaksel`,
   description:
-    "D'cool technical service melayani service dan perbaikan panggilan kulkas & mesin cuci LG, Samsung, Electrolux, serta merek lainnya di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000, kunjungan & servis Rp 250.000 di luar sparepart.",
+    "D'cool technical service melayani service dan perbaikan panggilan kulkas & mesin cuci LG, Samsung, Electrolux, serta merek lainnya di Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan Rp 175.000 dengan estimasi perbaikan transparan di lokasi.",
   path: '/',
   ogImage: '/images/kulkas-manifold-kompresor.jpg',
 });
@@ -51,7 +51,7 @@ export default function HomePage() {
                 Informasi Biaya di Awal
               </p>
               <h2 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
-                Tarif Kunjungan &amp; Jasa Servis Transparan
+                Informasi Biaya Kunjungan Transparan
               </h2>
             </div>
 
@@ -60,7 +60,7 @@ export default function HomePage() {
                 <div>
                   <dt className="font-semibold text-white">Biaya Kunjungan / Pengecekan</dt>
                   <dd className="text-[11px] text-slate-300 mt-0.5">
-                    Apabila perbaikan tidak dilanjutkan di lokasi
+                    Pengecekan fisik unit langsung oleh teknisi berpengalaman
                   </dd>
                 </div>
                 <dd className="text-base sm:text-lg font-extrabold text-white tabular-nums flex-shrink-0">
@@ -70,13 +70,13 @@ export default function HomePage() {
 
               <div className="py-3 flex items-baseline justify-between gap-4">
                 <div>
-                  <dt className="font-semibold text-white">Biaya Kunjungan &amp; Jasa Servis</dt>
+                  <dt className="font-semibold text-white">Estimasi Perbaikan &amp; Sparepart</dt>
                   <dd className="text-[11px] text-slate-300 mt-0.5">
-                    Di luar sparepart jika nanti ada yang perlu diganti
+                    Disampaikan terbuka &amp; disepakati sebelum pengerjaan dilakukan
                   </dd>
                 </div>
-                <dd className="text-base sm:text-lg font-extrabold text-emerald-300 tabular-nums flex-shrink-0">
-                  {servicePricing.visitAndServiceFeeFormatted}
+                <dd className="text-base sm:text-lg font-extrabold text-emerald-300 text-right flex-shrink-0">
+                  Diinfokan di Lokasi
                 </dd>
               </div>
             </dl>
@@ -152,7 +152,7 @@ export default function HomePage() {
               </p>
             </div>
             <div className="lg:col-span-5 lg:text-right text-xs text-text-muted">
-              <span>Biaya kunjungan Rp 175.000 | Kunjungan &amp; servis Rp 250.000 di luar sparepart.</span>
+              <span>Biaya kunjungan Rp 175.000 | Estimasi perbaikan diinfokan terbuka setelah pengecekan.</span>
             </div>
           </div>
 
@@ -182,7 +182,7 @@ export default function HomePage() {
                     Info Biaya Standar &amp; Konfirmasi Jam Kunjungan
                   </h3>
                   <p className="text-sm text-text-muted leading-relaxed">
-                    Kami menginformasikan biaya kunjungan &amp; servis {servicePricing.visitAndServiceFeeFormatted} ({servicePricing.sparepartNote}) atau biaya kunjungan {servicePricing.visitFeeFormatted}, lalu teknisi mengonfirmasi ulang waktu/jam kunjungannya sebelum berangkat.
+                    Kami menginformasikan biaya kunjungan {servicePricing.visitFeeFormatted} sejak awal, lalu teknisi mengonfirmasi ulang waktu/jam kunjungannya sebelum berangkat.
                   </p>
                 </div>
               </div>
@@ -280,7 +280,7 @@ export default function HomePage() {
                 Jadwalkan Kunjungan Teknisi ke Lokasi Anda
               </h2>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Tim teknisi <strong className="text-white font-semibold">{businessInfo.name}</strong> siap melayani area Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan {servicePricing.visitFeeFormatted}, kunjungan &amp; servis {servicePricing.visitAndServiceFeeFormatted} ({servicePricing.sparepartNote}).
+                Tim teknisi <strong className="text-white font-semibold">{businessInfo.name}</strong> siap melayani area Bekasi, Jakarta Timur, dan Jakarta Selatan. Biaya kunjungan {servicePricing.visitFeeFormatted}, dengan rincian estimasi perbaikan dan sparepart disampaikan terbuka setelah pengecekan di tempat.
               </p>
             </div>
 

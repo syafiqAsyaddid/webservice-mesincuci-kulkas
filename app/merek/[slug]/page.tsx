@@ -136,16 +136,16 @@ export default async function BrandDetailPage({ params }: PageProps) {
                 {servicePricing.visitFeeFormatted}
               </dd>
               <dd className="text-[11px] text-text-muted mt-0.5">
-                Jika perbaikan tidak dilanjutkan
+                Pengecekan langsung oleh teknisi berpengalaman
               </dd>
             </div>
             <div className="sm:border-l sm:border-border sm:pl-4">
-              <dt className="text-xs text-text-muted font-medium">Kunjungan &amp; Jasa Servis</dt>
-              <dd className="font-extrabold text-emerald-800 text-base sm:text-lg tabular-nums mt-0.5">
-                {servicePricing.visitAndServiceFeeFormatted}
+              <dt className="text-xs text-text-muted font-medium">Estimasi Perbaikan</dt>
+              <dd className="font-extrabold text-emerald-800 text-base sm:text-lg mt-0.5">
+                Transparan di Lokasi
               </dd>
               <dd className="text-[11px] text-text-muted mt-0.5">
-                Di luar sparepart jika ada penggantian
+                Disepakati dulu sebelum pengerjaan &amp; sparepart
               </dd>
             </div>
             <div className="sm:border-l sm:border-border sm:pl-4">
@@ -459,7 +459,7 @@ export default async function BrandDetailPage({ params }: PageProps) {
             Informasi Biaya &amp; Jadwal Teknisi
           </h2>
           <p className="text-sm text-text-muted leading-relaxed">
-            Penjelasan transparan mengenai biaya kunjungan {servicePricing.visitFeeFormatted}, biaya kunjungan dan servis {servicePricing.visitAndServiceFeeFormatted} ({servicePricing.sparepartNote}), serta konfirmasi jadwal kedatangan.
+            Penjelasan transparan mengenai biaya kunjungan {servicePricing.visitFeeFormatted}, transparansi estimasi perbaikan di lokasi, serta konfirmasi jadwal kedatangan.
           </p>
           <div className="pt-2">
             <Link
@@ -490,7 +490,7 @@ export default async function BrandDetailPage({ params }: PageProps) {
             Butuh Pengecekan Unit {brand.name} Hari Ini?
           </h2>
           <p className="text-sm text-slate-300 leading-relaxed">
-            Biaya kunjungan {servicePricing.visitFeeFormatted}, kunjungan &amp; servis {servicePricing.visitAndServiceFeeFormatted} di luar sparepart jika ada yang perlu diganti. {servicePricing.confirmationNote}
+            Biaya kunjungan {servicePricing.visitFeeFormatted}, estimasi biaya perbaikan dan sparepart disampaikan terbuka di tempat. {servicePricing.confirmationNote}
           </p>
         </div>
         <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto flex-shrink-0">

@@ -102,7 +102,7 @@ export default function LayananPage() {
             Biaya Standar &amp; Konfirmasi Teknisi
           </p>
           <p className="leading-relaxed">
-            Biaya kunjungan <strong className="text-primary-900">{servicePricing.visitFeeFormatted}</strong>, atau kunjungan &amp; servis <strong className="text-primary-900">{servicePricing.visitAndServiceFeeFormatted}</strong> ({servicePricing.sparepartNote}). {servicePricing.confirmationNote}
+            Biaya kunjungan <strong className="text-primary-900">{servicePricing.visitFeeFormatted}</strong>, dengan estimasi biaya perbaikan dan sparepart disampaikan terbuka setelah pengecekan di lokasi. {servicePricing.confirmationNote}
           </p>
           <Link
             href="/kontak"
